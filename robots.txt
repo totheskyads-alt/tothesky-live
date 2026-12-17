@@ -3,5 +3,6 @@ Allow: /
 Disallow: /guides/claude-gtm-setup-guide.pdf
 Disallow: /guides/claude-ga4-setup-guide.pdf
 Disallow: /guides/claude-clarity-setup-guide.pdf
+Disallow: /guides/claude-skills-ad-agency.zip
 
 Sitemap: https://tothesky.agency/sitemap.xml
