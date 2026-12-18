@@ -61,14 +61,14 @@
 <xhtml:link rel="alternate" hreflang="ro" href="https://tothesky.agency/ro/ghiduri/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://tothesky.agency/en/guides/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://tothesky.agency/ro/ghiduri/" />
-<lastmod>2026-12-17T00:00:00.000Z</lastmod>
+<lastmod>2026-12-18T00:00:00.000Z</lastmod>
 </url>
 <url>
 <loc>https://tothesky.agency/en/guides/</loc>
 <xhtml:link rel="alternate" hreflang="ro" href="https://tothesky.agency/ro/ghiduri/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://tothesky.agency/en/guides/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://tothesky.agency/ro/ghiduri/" />
-<lastmod>2026-12-17T00:00:00.000Z</lastmod>
+<lastmod>2026-12-18T00:00:00.000Z</lastmod>
 </url>
 <url>
 <loc>https://tothesky.agency/ro/despre/</loc>
@@ -447,6 +447,20 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://tothesky.agency/en/industries/firme-din-diaspora/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://tothesky.agency/ro/industrii/firme-din-diaspora/" />
 <lastmod>2026-11-24T00:00:00.000Z</lastmod>
+</url>
+<url>
+<loc>https://tothesky.agency/ro/ghiduri/claude-seo/</loc>
+<xhtml:link rel="alternate" hreflang="ro" href="https://tothesky.agency/ro/ghiduri/claude-seo/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tothesky.agency/en/guides/claude-seo/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://tothesky.agency/ro/ghiduri/claude-seo/" />
+<lastmod>2026-12-18T00:00:00.000Z</lastmod>
+</url>
+<url>
+<loc>https://tothesky.agency/en/guides/claude-seo/</loc>
+<xhtml:link rel="alternate" hreflang="ro" href="https://tothesky.agency/ro/ghiduri/claude-seo/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tothesky.agency/en/guides/claude-seo/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://tothesky.agency/ro/ghiduri/claude-seo/" />
+<lastmod>2026-12-18T00:00:00.000Z</lastmod>
 </url>
 <url>
 <loc>https://tothesky.agency/ro/ghiduri/claude-skills-ad-agency/</loc>
